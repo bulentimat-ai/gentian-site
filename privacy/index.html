@@ -34,7 +34,7 @@
 <main id="main">
 <div class="page-head"><div class="wrap"><h1>Privacy Policy</h1><p>What Gentian does with your information — based on how the app actually works.</p></div></div>
 <section><div class="wrap doc">
-<p class="meta">Effective 20 November 2026 · Applies to the Gentian – Swiss Alps app and this website.</p>
+<p class="meta">Effective 13 December 2026 · Applies to the Gentian – Swiss Alps app and this website.</p>
 
 <h2 style="margin-top:0">Summary</h2>
 <ul>
@@ -42,9 +42,9 @@
 <li>Your bucket list, completed places, saved trips, routes, GPX files and offline packs stay <strong>on your iPhone</strong>.</li>
 <li>Your precise position is used <strong>on your device</strong>. When you ask for something “near me”, Gentian sends an
 <strong>approximate position (rounded to about 1 km)</strong> to the data provider that answers the request.</li>
-<li>To load maps, timetables, weather, avalanche and closure information, your iPhone connects <strong>directly</strong>
+<li>To load maps, timetables, avalanche and closure information, your iPhone connects <strong>directly</strong>
 to independent public data providers, which see your IP address and what you requested.</li>
-<li>We (the developer) operate no server for the app and receive none of this data.</li>
+<li>The only server we operate is a small <strong>weather relay</strong> that forwards forecast requests to Open-Meteo. It stores no personal data (details in section&nbsp;2).</li>
 </ul>
 
 <h2>Who is responsible</h2>
@@ -62,17 +62,18 @@ to independent public data providers, which see your IP address and what you req
 It may be included in your own iCloud or iTunes device backups, which Apple handles under its privacy policy.</p>
 
 <h2>2. Information sent to third-party data providers</h2>
-<p>Gentian has no backend of its own. When a feature needs live data, your iPhone requests it directly from the
+<p>Gentian has no user accounts and no database of its own. When a feature needs live data, your iPhone requests it directly from the
 provider below over an encrypted (HTTPS) connection. Like any website, each provider receives your IP address and the
 request itself, and processes them under its own privacy policy and retention rules. We do not control or receive
-those records.</p>
+those records. Weather forecasts are the one exception: they are requested through the <strong>Gentian weather relay</strong>, a small server we run on Expo Hosting (Cloudflare network, which may process requests outside Switzerland, including in the USA). It adds our Open-Meteo licence key and forwards only the coordinates and altitude of the place to Open-Meteo. The relay accepts only points in and around Switzerland, rounds coordinates to about 100&nbsp;m and stores no personal data. Forecasts for the same place are cached for up to about an hour. To protect the service against abuse, the relay keeps a short-lived in-memory counter per IP address that is discarded after at most 10 minutes. Expo, the hosting provider, records technical request data (for example time, requested address including the coordinates, status and region) for operation and security under its own privacy policy.</p>
 <table><thead><tr><th>Provider</th><th>When</th><th>What the request contains</th></tr></thead><tbody>
 <tr><td>swisstopo / geo.admin.ch (Swiss Federal Office of Topography)</td><td>Viewing maps; elevation profiles; trail closures</td>
 <td>The map area you are viewing (map tiles); for elevation profiles, the points of the route you drew or imported; for closures, the destination’s position or your approximate position (rounded to about 1 km)</td></tr>
 <tr><td>transport.opendata.ch (Swiss open timetable data)</td><td>Trip planning; stop search; “nearest stop”</td>
 <td>Stops, dates and times you choose; text you type into stop search; for “nearest stop”, your approximate position (about 1 km)</td></tr>
-<tr><td>Weather forecast provider (currently Open-Meteo)</td><td>Forecasts</td><td>The destination’s coordinates and altitude, or your approximate position for “My location” (about 1 km)</td></tr>
+<tr><td>Gentian weather relay (Expo Hosting) → Open-Meteo (Switzerland)</td><td>Forecasts</td><td>The destination’s coordinates and altitude, or your approximate position for “My location” (about 1 km)</td></tr>
 <tr><td>WSL Institute for Snow and Avalanche Research SLF</td><td>Avalanche bulletin</td><td>A request for the current national bulletin (no location)</td></tr>
+<tr><td>Terrain Tiles (Mapzen dataset on Amazon Web Services)</td><td>Relief shading on the map</td><td>The map area you are viewing (elevation tiles)</td></tr>
 </tbody></table>
 <p>The exact set of providers is listed in the app under <em>Guides → Settings → Data sources &amp; attributions</em> and on our
 <a href="../data-sources/">Data sources</a> page.</p>
@@ -101,7 +102,7 @@ under their own privacy policies. Gentian adds no personal data or location to t
 <h2>4. Information we do not collect</h2>
 <p>We do not collect your name, e-mail address, contacts, photos, health data, payment data, advertising identifiers or
 usage analytics, and we do not track you across apps or websites. Gentian has no user accounts. No in-app purchases
-are active.</p>
+are active. If purchases are offered in the future, payment is handled entirely by Apple; we would receive no payment data, only Apple’s confirmation of what your Apple Account is entitled to.</p>
 
 <h2>5. Apple distribution and diagnostics</h2>
 <p>Apple distributes the app. If you join the TestFlight beta, Apple shares with the developer the information described
