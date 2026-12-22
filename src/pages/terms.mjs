@@ -1,0 +1,30 @@
+import { doc } from '../layout.mjs';
+import { SITE } from '../site.mjs';
+
+export default {
+  path: '/terms/',
+  title: 'Terms of Use and safety information · Gentian',
+  description: 'Terms of Use for Gentian: Premium purchases, editorial content, timetables, weather, emergency features and liability.',
+  body: doc({
+    title: 'Terms of Use and safety information', lead: `Effective ${SITE.legalDate}. For Gentian on iPhone and iPad.`,
+    sections: [
+      ['about', '1. About Gentian', '<p>Gentian is an independent travel guide to Switzerland, developed by Bülent İmat. By using the app you agree to these terms. The <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Apple Standard End User License Agreement (EULA)</a> governs the app licence.</p>'],
+      ['premium', '2. Premium', `<p>The app is free to download. All Premium options open the same features.</p>
+        <ul><li>Apple charges the total shown in the App Store confirmation sheet once, when you confirm.</li><li>Access starts at purchase. Passes last 7, 14 or 365 consecutive periods of 24 hours and then end by themselves, without further charges.</li><li>Lifetime access has no scheduled end.</li><li>Transport tickets are not included.</li></ul>
+        <h3>Restoring access</h3><p>Use Restore purchases with the same Apple Account to get back lifetime access or the time left on a pass. Restoring does not start a pass again and does not bring back travel data. The end of a pass does not delete your visits, notes or trips.</p>
+        <h3>Cancellation and refunds</h3><p>You can cancel in Apple’s payment sheet before you confirm. There is no automatic renewal to cancel. After a purchase you can ask Apple for a refund at <a href="https://reportaproblem.apple.com/" rel="noopener">reportaproblem.apple.com</a>. Whether you receive one depends on your region and circumstances. Apple may end access after a refund. Your statutory rights, including any right of withdrawal, are not affected.</p>
+        <p>The <a href="https://www.apple.com/legal/internet-services/itunes/ww/" rel="noopener">Apple Media Services Terms</a> of your region apply to App Store purchases.</p>`],
+      ['editorial', '3. Editorial content', '<p>The collections and their order, descriptions, visiting times, difficulty, seasons, tips and suggested trips are our own opinions and estimates. They are not official information from a tourism organisation, an operator or an authority. Conditions on site can change at any time.</p>'],
+      ['timetables', '4. Timetables, lifts and opening times', '<ul><li>Connections come from the open Swiss timetable through a service that does not guarantee availability. Times, platforms and running days can change at short notice.</li><li>Walking times and times on site are estimates.</li><li>Cable cars, railways and boats can stop for maintenance, weather, wind or season, and some need a reservation.</li><li>A reminder of the last way back is based on the timetable known when you set it. Check with the operator on the day.</li><li>Gentian sells no tickets and makes no bookings. Links open the operators’ websites.</li><li>The comparison of travel passes uses the prices you enter and rules that can change. Check with the seller before you buy.</li></ul>'],
+      ['weather', '5. Weather', '<ul><li>Forecasts are calculations for a point and a height. They can be wrong, above all in the mountains.</li><li>Notes about ice, wind, storms or clear hours are derived from forecasts. They are not official warnings. Official warnings are published by MeteoSwiss.</li><li>Gentian does not watch conditions for you and sends no weather alerts.</li></ul>'],
+      ['mountains', '6. In the mountains', '<p>Trips in the mountains carry real risks: sudden changes of weather, avalanches, falling rocks, ice, steep ground, height, sun and cold. A good forecast does not mean that a path is safe. You are responsible for your decisions, equipment and fitness. Follow the signs and instructions on site. When in doubt, turn back or go with a qualified guide.</p><p>Gentian is a travel guide and not a navigation device for hiking, cycling or winter sports.</p>'],
+      ['maps', '7. Maps, position and offline use', '<p>Your position can be inaccurate or missing in valleys, forests, gorges and buildings. Live information needs a connection. Saved guides hold a dated copy of the conditions, and iOS may delete saved map areas when storage is low.</p>'],
+      ['webcams', '8. Webcams and links', '<p>Webcams and linked websites belong to their operators. We do not control their content, their availability or the age of a picture. A webcam picture does not tell you whether a path is safe.</p>'],
+      ['emergency', '9. Emergency features', '<p>The emergency page helps you call Swiss emergency numbers and share your coordinates. It does not contact rescue services by itself, does not monitor you, and cannot work without mobile coverage or battery.</p>'],
+      ['sources', '10. Data from others', '<p>Gentian uses data from independent providers, listed under <a href="/data-sources/">Data sources</a>. It is not affiliated with SBB, swisstopo, MeteoSwiss, Rega, Switzerland Tourism or any railway, cable-car or tourism operator. Their names only identify the source of information.</p>'],
+      ['changes', '11. Availability and changes', '<p>Features can change, be interrupted or end, for example when a provider changes or stops a service. We may update these terms. The date at the top changes when we do.</p>'],
+      ['liability', '12. Liability', '<p>To the extent permitted by law, we are not liable for damage that results from relying on information in the app, from missing or wrong data of others, or from decisions made on the way. Nothing in these terms limits liability that cannot be limited by law, including for intent or gross negligence.</p>'],
+      ['law', '13. Applicable law', '<p>Swiss law governs these terms. Mandatory consumer protection rules of the country you live in remain in force.</p>'],
+    ],
+  }),
+};

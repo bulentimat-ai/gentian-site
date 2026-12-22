@@ -1,0 +1,224 @@
+[
+ {
+  "name": "Stadt Luzern · WC",
+  "use": "Municipal facilities and opening information",
+  "licence": "External link only",
+  "url": "https://www.stadtluzern.ch/dienstleistungeninformation/85756"
+ },
+ {
+  "name": "Stadt Zürich · Züri WC",
+  "use": "Public facility locations, titles or resized photographs matched by municipal fountain number",
+  "licence": "CC0 · Stadt Zürich",
+  "url": "https://data.stadt-zuerich.ch/dataset/geo_zueri_wc"
+ },
+ {
+  "name": "Stadt Zürich · Kunst im Stadtraum",
+  "use": "Public facility locations, titles or resized photographs matched by municipal fountain number",
+  "licence": "CC0 · Stadt Zürich",
+  "url": "https://data.stadt-zuerich.ch/dataset/geo_kunst_im_stadtraum"
+ },
+ {
+  "name": "Stadt Zürich · Brunnen",
+  "use": "Public facility locations, titles or resized photographs matched by municipal fountain number",
+  "licence": "CC0 · Stadt Zürich",
+  "url": "https://data.stadt-zuerich.ch/dataset/geo_brunnen"
+ },
+ {
+  "name": "Stadt Zürich · Brunnenfotos",
+  "use": "Public facility locations, titles or resized photographs matched by municipal fountain number",
+  "licence": "CC0 · Stadt Zürich",
+  "url": "https://data.stadt-zuerich.ch/dataset/dib_wvz_brunnenfotos"
+ },
+ {
+  "name": "Glacier Express",
+  "use": "GA and Half Fare on the listed service",
+  "licence": "Operator fare facts",
+  "url": "https://www.glacierexpress.ch/en/price"
+ },
+ {
+  "name": "Gornergrat Bahn",
+  "use": "GA and Half Fare on the listed service",
+  "licence": "Operator fare facts",
+  "url": "https://www.gornergrat.ch/en/pages/prices-gornergrat-bahn"
+ },
+ {
+  "name": "Pilatus",
+  "use": "GA and Half Fare on the listed service",
+  "licence": "Operator fare facts",
+  "url": "https://pilatus.ch/bahnen/tickets"
+ },
+ {
+  "name": "Rigi Bahnen",
+  "use": "GA and Half Fare on the listed service",
+  "licence": "Operator fare facts",
+  "url": "https://www.rigi.ch/en/inform/prices"
+ },
+ {
+  "name": "PLS Parkleitsystem Zürich AG · APDS",
+  "use": "Public garage names, addresses and coordinates",
+  "licence": "Public APDS 4.1 service · PLS Zürich",
+  "url": "https://www.parkleitsystem.ch/api-zugang"
+ },
+ {
+  "name": "Parking Luzern · Parkhäuser",
+  "use": "Garage names and entrance locations from the operator directory",
+  "licence": "Factual locations only · Parking Luzern",
+  "url": "https://www.parking-luzern.ch/parkhaeuser/"
+ },
+ {
+  "name": "swisstopo · swissNAMES3D",
+  "use": "Names and positions of landmark fountains. No drinking-water claim.",
+  "licence": "Free geodata · © swisstopo",
+  "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissnames3d"
+ },
+ {
+  "name": "Ville de Genève · Agenda",
+  "use": "Cultural event dates, titles and links",
+  "licence": "Factual listings only · Ville de Genève",
+  "url": "https://www.geneve.ch/agenda"
+ },
+ {
+  "name": "Museen Basel · Agenda",
+  "use": "External museum programme",
+  "licence": "External link only",
+  "url": "https://www.museenbasel.ch/en/agenda"
+ },
+ {
+  "name": "Basel Tourismus · Christmas markets",
+  "use": "Season dates, venues and opening times for 2026",
+  "licence": "Facts only · Basel Tourismus",
+  "url": "https://www.basel.com/en/events/christmas/christmas-market"
+ },
+ {
+  "name": "BABS / FOCP · KGS",
+  "use": "Category A national cultural property identifiers",
+  "licence": "Federal inventory · attribution BABS",
+  "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.babs.kulturgueter"
+ },
+ {
+  "name": "BAFU / FOEN · BLN",
+  "use": "Landscape inventory numbers and names",
+  "licence": "Open use · attribution BAFU",
+  "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bafu.bundesinventare-bln"
+ },
+ {
+  "name": "BAFU / FOEN · Parks",
+  "use": "Operational park perimeters",
+  "licence": "Open use · attribution BAFU",
+  "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bafu.schutzgebiete-paerke_nationaler_bedeutung"
+ },
+ {
+  "name": "BAFU / FOEN · Biosphere reserves",
+  "use": "Biosphere boundaries",
+  "licence": "Open use · BAFU",
+  "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bafu.schutzgebiete-biosphaerenreservate"
+ },
+ {
+  "name": "UNESCO World Heritage Centre",
+  "use": "Independent check of property numbers for Switzerland",
+  "licence": "Identifiers only · no photographs or descriptive text",
+  "url": "https://whc.unesco.org/en/statesparties/ch/"
+ },
+ {
+  "name": "BAFU / FOEN · World Natural Heritage",
+  "use": "Inscribed areas excluding buffers",
+  "licence": "Open use · attribution BAFU",
+  "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bafu.unesco-weltnaturerbe"
+ },
+ {
+  "name": "BLW / FOAG · AOP / IGP",
+  "use": "Registered designations and production areas. No claim of availability or certification of a venue.",
+  "licence": "Open use · attribution BLW",
+  "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.blw.ursprungsbezeichnungen"
+ },
+ {
+  "name": "MeteoSwiss · Climate normals",
+  "use": "Station air temperatures and sunshine hours, 1991–2020. Station selected by Gentian.",
+  "licence": "CC BY · MeteoSwiss",
+  "url": "https://www.meteoswiss.admin.ch/climate/the-climate-of-switzerland/climate-normals/climate-diagrams-and-normals-per-station.html"
+ },
+ {
+  "name": "BAFU / FOEN · Hydrological stations",
+  "use": "Temperature at the stated station and water levels at lake gauges",
+  "licence": "Open use · BAFU",
+  "url": "https://www.hydrodaten.admin.ch/en/seen-und-fluesse"
+ },
+ {
+  "name": "swisstopo · swissBATHY3D",
+  "use": "Lowest measured bed height. Gentian subtracts it from the reported water level. Estimates do not cover unmeasured areas.",
+  "licence": "Free geodata · © swisstopo",
+  "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d"
+ },
+ {
+  "name": "swisstopo · Official directory of localities",
+  "use": "Locality languages and municipality identifiers",
+  "licence": "Free geodata · © swisstopo",
+  "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo-vd.ortschaftenverzeichnis_plz"
+ },
+ {
+  "name": "BFS / FSO · HESTA",
+  "use": "Hotel nights per calendar day, 2023–25. Municipal averages calculated by Gentian.",
+  "licence": "© FSO · Tourist accommodation statistics",
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/en/px-x-1003020000_101/px-x-1003020000_101.px"
+ },
+ {
+  "name": "Canton Basel-Stadt · Facilities",
+  "use": "Public toilets (100031) and car parks (100088) with timestamped free spaces",
+  "licence": "CC BY 4.0 · Basel-Stadt",
+  "url": "https://data.bs.ch/explore/dataset/100088/"
+ },
+ {
+  "name": "Canton Basel-Stadt · Art",
+  "use": "Titles, locations and artists from public art inventory 100214",
+  "licence": "CC BY 4.0 · Basel-Stadt · © OpenStreetMap contributors",
+  "url": "https://data.bs.ch/explore/dataset/100214/"
+ },
+ {
+  "name": "Schweizerisches Nationalmuseum · Vues de la Suisse",
+  "use": "Photographs by Ad. Braun & Cie. with their inventory numbers and dating, resized for display",
+  "licence": "Open use with attribution · Schweizerisches Nationalmuseum",
+  "url": "https://opendata.swiss/en/dataset/historische-fotografien-vues-de-la-suisse-der-adolphe-braun-cie"
+ },
+ {
+  "name": "Kanton Basel-Stadt · Weihnachtsmarktstandorte",
+  "use": "Season and squares of the Basel Christmas markets",
+  "licence": "Open use with attribution · Geoinformation Kanton Basel-Stadt",
+  "url": "https://www.geo.bs.ch/weihnachtsmarkt"
+ },
+ {
+  "name": "SBB Historic · Station photographs",
+  "use": "Archive photographs with individual catalogue references, resized for display",
+  "licence": "Open use with attribution · SBB Historic",
+  "url": "https://data.sbb.ch/explore/dataset/historische-bahnhofbilder/"
+ },
+ {
+  "name": "SBB · Station photographs",
+  "use": "Later photographs of the same stations, resized for display. Capture date unspecified.",
+  "licence": "Open use with attribution · SBB",
+  "url": "https://data.sbb.ch/explore/dataset/bilder-von-bahnhofen/"
+ },
+ {
+  "name": "opentransportdata.swiss · Station and train details",
+  "use": "Gentian processing of ATLAS service points, ticket counters, machines, information desks, toilets and parking, wheelchair access, BehiG low-floor vehicles, GTFS, occupancy, formations and service alerts",
+  "licence": "Open mobility data terms · opentransportdata.swiss",
+  "url": "https://opentransportdata.swiss/en/terms-of-use/"
+ },
+ {
+  "name": "swisstopo — swissBOUNDARIES3D (January 2026)",
+  "use": "Canton boundaries of the Passport map (\"My map\")",
+  "licence": "Free geodata under swisstopo terms of use; credit \"© swisstopo • swissBOUNDARIES3D • January 2026\"",
+  "url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices"
+ },
+ {
+  "name": "swisstopo — swissBOUNDARIES3D (data status 1 January 2027)",
+  "use": "The national border and the optional canton borders drawn on the Map (geo.admin.ch layers \"swissBOUNDARIES3D Land\" and \"Kantonsgebiet\", simplified and bundled with the app)",
+  "licence": "Free geodata under swisstopo terms of use; credit \"© swisstopo\"",
+  "url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices"
+ },
+ {
+  "name": "swisstopo — Official directory of building addresses",
+  "use": "The nearest official address to your location or to a point chosen on the map (\"near …\")",
+  "licence": "Free geodata under swisstopo / geo.admin.ch terms of use; credit \"© swisstopo\"",
+  "url": "https://www.geo.admin.ch/en/general-terms-of-use-fsdi"
+ }
+]
