@@ -1,9 +1,24 @@
+import { createHash } from 'node:crypto';
+
 import { NAV, SITE } from './site.mjs';
 import { esc, icon } from './ui.mjs';
 
 export const badge = (cls = '') => `<a class="store${cls ? ` ${cls}` : ''}" href="${SITE.appStore}" target="_blank" rel="noopener"><img src="/img/app-store.svg" width="180" height="60" alt="Download Gentian on the App Store (opens in a new tab)"></a>`;
 
 const brand = (tag = '') => `<a class="brand" href="/"${tag}><img src="/img/icon-96.png" width="36" height="36" alt="">${SITE.name}<span class="sr">, home</span></a>`;
+
+/**
+ * The strip above the header that offers the app, on iPhone and iPad only: there is no app for other devices.
+ * It is decided before the page is drawn, so nothing jumps. Closing it lasts until the tab is closed.
+ */
+const EARLY = `(function(){try{var n=navigator,i=/iPhone|iPad|iPod/.test(n.userAgent)||/Macintosh/.test(n.userAgent)&&n.maxTouchPoints>1;if(i&&!sessionStorage.getItem('get-app-closed'))document.documentElement.classList.add('get-app')}catch(e){}})()`;
+const EARLY_HASH = createHash('sha256').update(EARLY).digest('base64');
+const getApp = `<aside class="get" data-get aria-label="Get the app">
+  <button type="button" class="get-close" data-get-close aria-label="Close">${icon('close')}</button>
+  <img src="/img/icon-96.png" width="52" height="52" alt="">
+  <p><strong>${SITE.name}</strong><span>Free on the App Store</span></p>
+  <a href="${SITE.appStore}">Get app</a>
+</aside>`;
 
 const links = (path) => NAV.map(([href, label]) => `<li><a href="${href}"${href === path ? ' aria-current="page"' : ''}>${label}</a></li>`).join('');
 
@@ -16,14 +31,14 @@ export function layout({ path, title, description, body, home = false, head = ''
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-${EARLY_HASH}'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script>${EARLY}</script>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 ${path === '/404' ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">`}
 <meta name="theme-color" content="#0E2A47">
 <meta name="color-scheme" content="light">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="apple-itunes-app" content="app-id=${SITE.appStoreId}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${SITE.full}">
 <meta property="og:title" content="${esc(title)}">
@@ -46,6 +61,7 @@ ${head}<script type="module" src="${js}"></script>
 </head>
 <body class="${home ? 'home' : 'inner'}">
 <a class="skip" href="#main">Skip to content</a>
+${getApp}
 <header class="top" data-top>
   <div class="wrap top-row">
     ${brand(home ? ' aria-current="page"' : '')}

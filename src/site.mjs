@@ -5,7 +5,6 @@ export const SITE = {
   subtitle: 'Explore Switzerland',
   full: 'Gentian - Explore Switzerland',
   appStore: 'https://apps.apple.com/app/id6836983660',
-  appStoreId: '6836983660',
   support: 'support@gentianapp.com',
   info: 'info@gentianapp.com',
   issues: 'https://github.com/bulentimat-ai/gentian-site/issues',

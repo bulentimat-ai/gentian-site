@@ -19,6 +19,12 @@ const top = $('[data-top]');
 const hero = $('.hero');
 if (hero) new IntersectionObserver(([e]) => top.classList.toggle('is-solid', !e.isIntersecting), { rootMargin: '-72px 0px 0px 0px', threshold: 0 }).observe(hero);
 
+// The strip that offers the app stays closed until the tab is closed.
+$('[data-get-close]').addEventListener('click', () => {
+  root.classList.remove('get-app');
+  try { sessionStorage.setItem('get-app-closed', '1'); } catch { /* private mode: it simply comes back */ }
+});
+
 // The menu closes after a choice, with Escape, and when something else is pressed.
 const menu = $('[data-menu]');
 menu.addEventListener('click', (e) => { if (e.target.closest('nav a')) menu.open = false; });

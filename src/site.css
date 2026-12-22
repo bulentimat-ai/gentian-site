@@ -65,10 +65,23 @@ h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.14 }
 .checks li { display: flex; gap: 12px; align-items: flex-start }
 .checks .icon { width: 22px; height: 22px; margin-top: 2px; padding: 4px; border-radius: 50%; background: var(--blue-soft); color: var(--blue); stroke-width: 3.4 }
 
+/* The strip that offers the app, on iPhone and iPad */
+.get { display: none }
+.get-app .get { display: flex; align-items: center; gap: 12px; min-height: 76px; padding: 10px max(16px, env(safe-area-inset-right)) 10px max(4px, env(safe-area-inset-left)); background: var(--paper); border-bottom: 1px solid var(--line) }
+.get-close { flex: none; display: grid; place-items: center; width: 44px; height: 44px; margin-right: -8px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--muted) }
+.get img { flex: none; width: 52px; height: 52px; border-radius: 12px }
+.get p { flex: 1; min-width: 0; font-size: .875rem; line-height: 1.35 }
+.get strong, .get span { display: block }
+.get strong { font-weight: 600 }
+.get span { color: var(--muted) }
+.get a { flex: none; display: grid; place-items: center; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--blue); border-radius: 12px; color: var(--blue); font-weight: 600; font-size: .9375rem; text-decoration: none }
+.get a:active { background: var(--blue); color: #fff }
+.get-app .home .top:not(.is-solid) .btn-small { visibility: hidden }
+
 /* Header */
-.top { position: fixed; inset: 0 0 auto; z-index: 50; padding-top: env(safe-area-inset-top); background: var(--glacier); color: var(--ink); transition: background-color .3s, color .3s, box-shadow .3s }
-.top.is-solid, .inner .top { box-shadow: 0 1px 0 var(--line) }
-.home .top:not(.is-solid):not(:has(.menu[open])) { background: linear-gradient(#0a1f3673, #0a1f3600); color: #fff }
+.top { position: sticky; top: 0; margin-bottom: calc(-73px - env(safe-area-inset-top)); border-bottom: 1px solid transparent; z-index: 50; padding-top: env(safe-area-inset-top); background: var(--glacier); color: var(--ink); transition: background-color .3s, color .3s, box-shadow .3s }
+.top.is-solid, .inner .top { border-color: var(--line) }
+.home .top:not(.is-solid):not(:has(.menu[open])) { background: linear-gradient(#0a1f3673, #0a1f3600) padding-box; color: #fff }
 .top-row { display: flex; align-items: center; gap: var(--s3); min-height: 72px }
 .brand { display: inline-flex; align-items: center; gap: 12px; margin-right: auto; min-height: 44px; font: 600 1.375rem/1 var(--display); letter-spacing: -.01em; color: inherit; text-decoration: none }
 .brand img { border-radius: 9px }
@@ -342,7 +355,7 @@ tbody th { font-weight: 600 }
   .hero-photo img { object-position: 50% 100% }
   .hero::before { background: linear-gradient(180deg, #0a1f3659, #0a1f3633 60%, #0a1f3600 80%) }
   .hero-row { grid-template-columns: minmax(0, 1fr); gap: 40px }
-  .hero h1 { font-size: clamp(2.875rem, 14vw, 4rem) }
+  .hero h1 { font-size: clamp(2rem, 13.5vw, 4rem) }
   .hero-phones { width: 100%; justify-content: center; height: clamp(430px, 82vw, 560px); overflow: hidden; align-items: flex-start; padding-top: 4px }
   .hero-phones .phone:last-child { width: clamp(256px, 69vw, 360px); max-width: none; min-width: 0; margin: 0 auto }
   .photo-credit { left: 0; right: 0; bottom: 0; margin: 0; border-radius: 0; padding: 8px var(--gutter); text-align: center; background: #0a1f36cc; font-size: .75rem }
@@ -366,4 +379,4 @@ tbody th { font-weight: 600 }
   *, ::before, ::after { animation: none !important; transition: none !important }
   .js [data-reveal], .js .dusk-train:not(.is-in) { opacity: 1; transform: none }
 }
-@media print { .top, .foot, .toc, .skip { display: none } .page-head { background: none; color: inherit; padding: 0 } .js [data-reveal] { opacity: 1; transform: none } }
+@media print { .get, .top, .foot, .toc, .skip { display: none } .page-head { background: none; color: inherit; padding: 0 } .js [data-reveal] { opacity: 1; transform: none } }
