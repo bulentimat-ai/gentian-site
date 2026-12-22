@@ -12,11 +12,15 @@ export const SITE = {
   legalDate: '22 December 2026',
 };
 
+/** One menu for every screen: the row at the top on a computer, the list behind the button on a phone. */
 export const NAV = [
   ['/#premium', 'Premium'],
   ['/#features', 'Features'],
   ['/#collections', 'Collections'],
   ['/#before-you-go', 'Before you go'],
   ['/support/', 'Support'],
+  ['/data-sources/', 'About &amp; sources'],
   ['/contact/', 'Contact'],
+  ['/privacy/', 'Privacy'],
+  ['/terms/', 'Terms'],
 ];

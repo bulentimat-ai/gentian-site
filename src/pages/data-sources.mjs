@@ -15,11 +15,14 @@ const photo = (p) => p.author
 
 export default {
   path: '/data-sources/',
-  title: 'Data sources and photo credits · Gentian',
-  description: 'Where the maps, timetables, forecasts, public data and photographs in Gentian and on this website come from, with their licences.',
+  title: 'About & sources · Gentian',
+  description: 'Who makes Gentian, and where its maps, timetables, forecasts, public data and photographs come from, with their licences.',
   body: doc({
-    title: 'Data sources and photo credits', lead: 'Where the information and pictures in Gentian and on this website come from.',
+    title: 'About &amp; sources', lead: 'Who makes Gentian, and where its information and pictures come from.',
     sections: [
+      ['about', 'About Gentian', `<p>Gentian is a travel guide to Switzerland for iPhone and iPad, made for visitors who explore by train, by boat and on foot. It is developed and published by Bülent İmat, an independent developer.</p>
+        <ul><li><strong>The places:</strong> we choose and rank the 700 places ourselves. No place, operator or tourism organisation pays to be listed.</li><li><strong>The business:</strong> the app is free to download and paid for by optional Premium. It has no advertising.</li><li><strong>The limits:</strong> it is a guide, not a navigation device and not an official source. Check times and conditions on site.</li></ul>
+        <p>See also the <a href="/privacy/">Privacy Policy</a>, the <a href="/terms/">Terms of Use</a> and <a href="/contact/">Contact</a>.</p>`],
       ['maps', 'Maps, timetables and weather', `<p>Gentian is independent. None of the organisations on this page has commissioned, checked or endorsed it. Their data stays under their own terms.</p>${table('Main data sources', ['Source', 'Used for', 'Licence and credit'], [
         [link('https://www.geo.admin.ch/en/general-terms-of-use-fsdi', 'swisstopo, Federal Office of Topography'), 'Maps, aerial pictures, the base of Gentian Relief, borders, search for addresses and places', 'Free use with credit: © swisstopo'],
         [link('https://transport.opendata.ch', 'opentransportdata.swiss via transport.opendata.ch'), 'Connections, stops and named places', 'Open data. Timetable data: opentransportdata.swiss'],

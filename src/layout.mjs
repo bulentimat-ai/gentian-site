@@ -68,7 +68,7 @@ ${getApp}
     <nav class="nav" aria-label="Main"><ul>${links(path)}</ul></nav>
     <a class="btn btn-small" href="${SITE.appStore}" target="_blank" rel="noopener">Download<span class="sr"> on the App Store (opens in a new tab)</span></a>
     <details class="menu" data-menu><summary><span class="sr">Menu</span>${icon('menu', 'menu-open')}${icon('close', 'menu-close')}</summary>
-      <nav aria-label="Menu"><ul>${links(path)}<li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></nav></details>
+      <nav aria-label="Menu"><ul>${links(path)}</ul></nav></details>
   </div>
 </header>
 <main id="main" tabindex="-1">
@@ -80,7 +80,7 @@ ${body}
       <p>An independent travel guide to Switzerland for iPhone and iPad.</p>
       <p>Not affiliated with SBB, swisstopo, MeteoSwiss, Rega, Switzerland Tourism or any operator.</p></div>
     <nav aria-label="App"><h2>App</h2><ul><li><a href="/#premium">Premium</a></li><li><a href="/#features">Features</a></li><li><a href="/#inside">App screens</a></li><li><a href="/support/">Support and FAQ</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
-    <nav aria-label="Legal"><h2>Legal</h2><ul><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/data-sources/">Data sources and photo credits</a></li></ul></nav>
+    <nav aria-label="Legal"><h2>Legal</h2><ul><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/data-sources/">About &amp; sources</a></li></ul></nav>
   </div>
   <div class="wrap foot-small"><p>© 2026 Bülent İmat. Map data © swisstopo. Opening photograph: Stan45, public domain. App Store, iPhone and iPad are trademarks of Apple Inc.</p></div>
 </footer>
