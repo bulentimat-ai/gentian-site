@@ -208,7 +208,7 @@ h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.14 }
 .before { background: var(--midnight); color: #fff; padding-block: var(--band) }
 .before .eyebrow { color: var(--sun) }
 .before .lead { color: #C9D7E8 }
-.before-grid { display: grid; grid-template-columns: 1fr 1fr minmax(240px, 300px); gap: 24px; align-items: stretch }
+.before-grid { display: grid; grid-template-columns: 1fr 1fr 236px; gap: 24px; align-items: stretch }
 .note-card { padding: 32px; border-radius: var(--round); background: #17375A; border: 1px solid #ffffff1c }
 .note-card h3 { margin-bottom: 20px }
 .note-card a { color: var(--blue-pale) }
