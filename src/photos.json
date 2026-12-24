@@ -11,9 +11,21 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melchsee-Frutt.jpg"
  },
  {
+  "id": "aletsch-eggishorn",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "Aletschgletscher vom Eggishorn 180°-Panorama - panoramio.jpg",
+  "author": "sony@100",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aletschgletscher_vom_Eggishorn_180%C2%B0-Panorama_-_panoramio.jpg"
+ },
+ {
   "id": "bern-arcades",
   "where": [
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Bern_-_Kramgasse_mit_Zytglogge_(2014).jpg",
   "author": "JoachimKohler-HB",
@@ -26,7 +38,8 @@
   "where": [
    "App screens",
    "Collections",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "RhB ABe 4-4 III mit Bernina-Express am Lago Bianco.jpg",
   "author": "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
@@ -39,7 +52,8 @@
   "where": [
    "App screens",
    "Collections",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg",
   "author": "Giles Laurent",
@@ -48,10 +62,22 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg"
  },
  {
+  "id": "federal-palace",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "Bundeshaus_Bundesplatz_Bern.jpg",
+  "author": "Baikonur",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundeshaus_Bundesplatz_Bern.jpg"
+ },
+ {
   "id": "fraumuenster",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Fraumünster,_Münsterbrücke_and_St._Peter,_Zürich,_20250330_1243_7934.jpg",
   "author": "Jakub Hałun",
@@ -60,10 +86,22 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraum%C3%BCnster%2C_M%C3%BCnsterbr%C3%BCcke_and_St._Peter%2C_Z%C3%BCrich%2C_20250330_1243_7934.jpg"
  },
  {
+  "id": "glacier-express",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "2011-07-25 14-26-41 Carrera.jpg",
+  "author": "Hansueli Krapf",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011-07-25_14-26-41_Carrera.jpg"
+ },
+ {
   "id": "gornergrat",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "GGB Bhe 4-4 Gornergrat - Rotenboden.jpg",
   "author": "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
@@ -72,10 +110,22 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:GGB_Bhe_4-4_Gornergrat_-_Rotenboden.jpg"
  },
  {
+  "id": "grindelwald-first",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "Bachalpsee_reflection.jpg",
+  "author": "Ryan Gsell",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bachalpsee_reflection.jpg"
+ },
+ {
   "id": "grossmuenster",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Grossmünster_and_Limmat_River,_Zurich,_20250330_1239_7931.jpg",
   "author": "Jakub Hałun",
@@ -84,9 +134,21 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grossm%C3%BCnster_and_Limmat_River%2C_Zurich%2C_20250330_1239_7931.jpg"
  },
  {
+  "id": "gruyeres",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "Gruyères_et_sa_cité_médiévale.jpg",
+  "author": "Christian David",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gruy%C3%A8res_et_sa_cit%C3%A9_m%C3%A9di%C3%A9vale.jpg"
+ },
+ {
   "id": "hg-samtisersee",
   "where": [
-   "App screens"
+   "App screens",
+   "App Store pictures and films"
   ],
   "file": "Der_Sämtisersee_im_Herbstkleid.jpg",
   "author": "Barbara Steinemann",
@@ -97,7 +159,8 @@
  {
   "id": "hg-talalpsee",
   "where": [
-   "Collections"
+   "Collections",
+   "App Store pictures and films"
   ],
   "file": "Talalpsee.JPG",
   "author": "Tschubby",
@@ -110,7 +173,8 @@
   "where": [
    "App screens",
    "Collections",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "1_lauterbrunnen_valley_wengen_2022.jpg",
   "author": "Chensiyuan",
@@ -122,7 +186,8 @@
   "id": "lavaux",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Lavaux_Switzerland.jpg",
   "author": "Lorenz Poffet",
@@ -134,7 +199,8 @@
   "id": "lucerne",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Kapellbruecke.JPG",
   "author": "Simon Koopmann",
@@ -143,9 +209,32 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapellbruecke.JPG"
  },
  {
+  "id": "monte-bre",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "CH.TI.Castagnola 2021-04-17 Lago-di-Lugano 0829 16x9-R 16K.jpg",
+  "author": "Roy Egloff",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH.TI.Castagnola_2021-04-17_Lago-di-Lugano_0829_16x9-R_16K.jpg"
+ },
+ {
+  "id": "muottas-muragl",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "Muottas Muragl Aussicht.jpg",
+  "author": "Bettina Huber",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muottas_Muragl_Aussicht.jpg"
+ },
+ {
   "id": "murren",
   "where": [
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "1_Mürren_2022.jpg",
   "author": "Chensiyuan",
@@ -157,7 +246,8 @@
   "id": "oeschinensee",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "oeschinensee.jpg",
   "author": null,
@@ -169,7 +259,8 @@
   "id": "ride-jungfrau",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Jungfraubahn_train_at_the_Kleine_Scheidegg_railway_station.jpg",
   "author": "Maria Feofilova",
@@ -192,7 +283,8 @@
   "id": "rigi",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "RB BDhe 2-4 II Rigi Staffel - Rigi Kulm.jpg",
   "author": "Kabelleger / David Gubler",
@@ -204,7 +296,8 @@
   "id": "st-moritz",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Blick über den Sankt Moritzersee auf Sankt Moritz.jpg",
   "author": "JoachimKohler-HB",
@@ -226,7 +319,8 @@
  {
   "id": "taste-kornhaus",
   "where": [
-   "App screens"
+   "App screens",
+   "App Store pictures and films"
   ],
   "file": "Kornhaus_Bern_(3).jpg",
   "author": "Raphael Frey",
@@ -257,10 +351,33 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Confiserie_Spr%C3%BCngli_2010.jpg"
  },
  {
+  "id": "taste-zeughaus",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "Zürich_Zeughauskeller.jpg",
+  "author": "Paebi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_Zeughauskeller.jpg"
+ },
+ {
+  "id": "thun-castle",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "Thun_Schloss_Thun_2.JPG",
+  "author": "Zairon",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thun_Schloss_Thun_2.JPG"
+ },
+ {
   "id": "town-bern",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Altstadt_Bern_(Südostseite).jpg",
   "author": "© August Geyler / Wikimedia Commons",
@@ -272,7 +389,8 @@
   "id": "town-interlaken",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "2011-07-22_Berna_Oberlando_(Foto_Dietrich_Michael_Weidmann)_202.JPG",
   "author": "Dietrich Michael Weidmann",
@@ -284,7 +402,8 @@
   "id": "town-lucerne",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Aerial_view_of_Luzern_Altstadt_rechts_(2).jpg",
   "author": "Beat Ruest",
@@ -307,7 +426,8 @@
   "id": "town-weggis",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "00_0073_Weggis_-_Kirche.jpg",
   "author": "W. Bulach",
@@ -319,7 +439,8 @@
   "id": "town-zermatt",
   "where": [
    "App screens",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "1_zermatt_evening_2022.jpg",
   "author": "Chensiyuan",
@@ -339,9 +460,32 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Lindenhof_-_Limmat_-_rechtsseitige_Altstadt.jpg"
  },
  {
+  "id": "visit-bergbahn",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "Bahnmuseum_Albula-10.jpg",
+  "author": "Asurnipal",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahnmuseum_Albula-10.jpg"
+ },
+ {
+  "id": "visit-einstein",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "Einsteinhausberne.jpg",
+  "author": "Gerd Kortemeyer",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Einsteinhausberne.jpg"
+ },
+ {
   "id": "visit-gruyere",
   "where": [
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Cave_d'affinage_à_Gruyères.JPG",
   "author": "Velatrix",
@@ -352,7 +496,8 @@
  {
   "id": "visit-klee",
   "where": [
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Zentrum_Paul_Klee,_Bern_-_ch.jpg",
   "author": "Lysippos",
@@ -376,7 +521,8 @@
   "where": [
    "App screens",
    "Collections",
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Landesmuseum_Zürich,_2017.jpg",
   "author": "Burkhard Mücke",
@@ -387,7 +533,8 @@
  {
   "id": "visit-verkehr",
   "where": [
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Swiss_Museum_of_Transportation(Verkehrshaus_der_Schweiz)_Lucerne,_Switzerland_(Ank_Kumar,_Infosys_Limited)_05.jpg",
   "author": "Ank Kumar",
@@ -398,7 +545,8 @@
  {
   "id": "visit-zermatt",
   "where": [
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "Matterhorn_museum.jpg",
   "author": "Iter1",
@@ -409,12 +557,24 @@
  {
   "id": "wengen",
   "where": [
-   "Film"
+   "Film",
+   "App Store pictures and films"
   ],
   "file": "1_wengen_2012.jpg",
   "author": "chensiyuan",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_wengen_2012.jpg"
+ },
+ {
+  "id": "zermatt-five-lakes",
+  "where": [
+   "App Store pictures and films"
+  ],
+  "file": "Stellisee mit Matterhorn.jpg",
+  "author": "David Kratschmann",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stellisee_mit_Matterhorn.jpg"
  }
 ]
