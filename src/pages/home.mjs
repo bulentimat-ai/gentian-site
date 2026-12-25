@@ -17,7 +17,6 @@ const hero = `
       <p class="lead">Lakes, old towns, mountain railways and quiet corners: 700&nbsp;places on one map, with ideas for your day and a stamp for every visit.</p>
       <div class="hero-cta">${badge()}<a class="btn btn-ghost" href="#features">See what is inside</a></div>
       <ul class="facts"><li>Free to download</li><li>iPhone and iPad</li><li>No account, no ads</li><li>14 languages</li></ul>
-      <p class="rollout">These pages show the new version. It may reach your App Store a little later.</p>
     </div>
     <div class="hero-phones">${phone('passport', 'The Gentian Passport: 30 of 700 places visited, with recent stamps', { cls: 'phone-back', sizes: '260px' })}${phone('map', 'The Gentian map of the Bernese Oberland with places marked by collection', { eager: true, sizes: '(max-width: 700px) 60vw, 300px' })}</div>
   </div>
@@ -83,7 +82,7 @@ const features = `
         <div class="tile-text"><p class="eyebrow">Gentian Relief</p><h3>All of Switzerland on one&nbsp;map.</h3>
         <p>A relief map drawn for travellers, with the seven collections in their own colours.</p>
         ${checks(['Filter by collection, canton, visiting time and places you have been', 'Search 700 places, or start from a suggestion such as castles or lakes', 'Switch to the national map or aerial pictures from swisstopo'])}</div>
-        <div class="duo">${phone('map', 'Places on the relief map around Lake Thun and Lake Brienz')}${phone('guides', 'The Guides page with tools, safety and travel topics', { cls: 'phone-low' })}</div>
+        <div class="duo">${phone('map', 'Places on the relief map around Lake Thun and Lake Brienz')}${phone('guides', 'The practical guides with illustrated topics, open at Transport', { cls: 'phone-low' })}</div>
       </article>
       <article class="tile tile-half tile-today" data-reveal>
         <div class="tile-text"><p class="eyebrow">Discover</p><h3>A suggestion for today.</h3><p>Every day one place that fits the season, the weather and what you like. Short on time? Filter by half a day, indoors or by public transport.</p></div>
@@ -95,14 +94,14 @@ const features = `
       </article>
       <article class="tile tile-wide tile-pad" data-reveal>
         <div class="tile-text"><p class="eyebrow">iPhone and iPad</p><h3>Plan on the big screen.</h3><p>On iPad the map and its places stand side by side. Spread out the country at breakfast, then take the iPhone along.</p></div>
-        <div class="pad"><div class="pad-screen">${pic('pad-map', { alt: 'Gentian on iPad: a list of places next to the map of central Switzerland', sizes: '(max-width: 900px) 92vw, 760px' })}</div></div>
+        <div class="pad"><div class="pad-screen">${pic('pad-map', { alt: 'Gentian on iPad: a list of places next to the relief map of Switzerland', sizes: '(max-width: 900px) 92vw, 760px' })}</div></div>
       </article>
       <article class="tile tile-half tile-weather" data-reveal>
         <div class="tile-text"><p class="eyebrow">Weather</p><h3>The weather up there, not down here.</h3><p>Forecasts for the height of each place, the next seven days, and webcams from the operators at 71 places.</p></div>
-        ${phone('weather', 'Weather for Oeschinensee at 1,578 metres with a note about ice and snow', { cls: 'phone-cut' })}
+        ${phone('weather', 'Weather for Oeschinensee at 1,578 metres under a map with today’s forecast for Swiss towns', { cls: 'phone-cut' })}
       </article>
       <article class="tile tile-half tile-tips" data-reveal>
-        <div class="tile-text"><p class="eyebrow">Good to know</p><h3>Tickets, luggage, first&nbsp;words.</h3><p>Seventeen short guides answer what visitors ask: which ticket to buy, where to leave the bag, what to tip and how to say hello.</p>
+        <div class="tile-text"><p class="eyebrow">Good to know</p><h3>Tickets, luggage, first&nbsp;words.</h3><p>Eighteen short guides answer what visitors ask: which ticket to buy, where to leave the bag, what to tip and how to say hello.</p>
         ${checks(['Compare travel passes with the prices you enter', 'First words in German, French and Italian', 'Travelling with children or a dog'])}</div>
         <img class="tile-art" src="/img/art-meadow.svg" width="900" height="560" alt="" loading="lazy">
       </article>
@@ -148,7 +147,7 @@ const before = `
       <div class="note-card" data-reveal><h3>Good to remember</h3>
         <ul class="dots"><li>Timetables, weather and opening times come from others and can change at short notice.</li><li>Check departures and the last way back with the operator on the day.</li><li>Gentian is a travel guide. It has no turn-by-turn navigation for hiking or cycling.</li><li>Official weather warnings are published by MeteoSwiss. The app links to them.</li></ul>
         <p><a href="/terms/">Terms of Use and safety information</a></p></div>
-      <div class="before-phone" data-reveal>${phone('sos', 'The emergency page with the numbers 112 and 1414 and the current position', { light: true })}</div>
+      <div class="before-phone" data-reveal>${phone('sos', 'The emergency page with the numbers 112 and 1414 and the current position')}</div>
     </div>
   </div>
 </section>`;
@@ -179,7 +178,7 @@ const SCREENS = [
 const inside = `
 <section class="section inside" id="inside" aria-labelledby="inside-title">
   <div class="wrap inside-head">
-    <div class="head" data-reveal><p class="eyebrow">App screens</p><h2 id="inside-title">Inside Gentian</h2><p class="lead">The new version, captured in December 2026 with live weather.</p></div>
+    <div class="head" data-reveal><p class="eyebrow">App screens</p><h2 id="inside-title">Inside Gentian</h2><p class="lead">Screens of the app, captured in December 2026 with live weather.</p></div>
     <div class="inside-tools"><button class="btn btn-line" type="button" data-film hidden>${icon('play')}Watch the film</button><div class="arrows" data-arrows hidden><button type="button" data-prev aria-label="Previous screens">${icon('left')}</button><button type="button" data-next aria-label="Next screens">${icon('right')}</button></div></div>
   </div>
   <ul class="rail" data-rail tabindex="0" aria-label="App screens, scroll sideways">${SCREENS.map(([id, label, alt, light]) => `<li>${phone(id, alt, { light, sizes: '260px' })}<p>${label}</p></li>`).join('')}</ul>

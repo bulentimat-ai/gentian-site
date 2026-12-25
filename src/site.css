@@ -126,7 +126,6 @@ h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.14 }
 .facts { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 28px; font-size: .9375rem; font-weight: 500 }
 .facts li { display: flex; align-items: center; gap: 9px }
 .facts li::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--sun) }
-.rollout { margin-top: 12px; font-size: .875rem; color: #E3ECF8 }
 .hero-phones { position: relative; display: flex; align-items: flex-end; width: clamp(330px, 34vw, 460px) }
 .hero-phones .phone:last-child { width: min(300px, 38svh); margin-left: auto; min-width: 250px }
 .hero-phones .phone-back { position: absolute; left: 0; bottom: 6%; width: min(240px, 30svh); min-width: 200px }

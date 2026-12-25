@@ -13,6 +13,7 @@
  {
   "id": "aletsch-eggishorn",
   "where": [
+   "Film",
    "App Store pictures and films"
   ],
   "file": "Aletschgletscher vom Eggishorn 180°-Panorama - panoramio.jpg",
@@ -36,8 +37,8 @@
  {
   "id": "bernina-express",
   "where": [
-   "App screens",
    "Collections",
+   "App screens",
    "Film",
    "App Store pictures and films"
   ],
@@ -50,8 +51,8 @@
  {
   "id": "chillon",
   "where": [
-   "App screens",
    "Collections",
+   "App screens",
    "Film",
    "App Store pictures and films"
   ],
@@ -88,6 +89,7 @@
  {
   "id": "glacier-express",
   "where": [
+   "App screens",
    "App Store pictures and films"
   ],
   "file": "2011-07-25 14-26-41 Carrera.jpg",
@@ -100,7 +102,6 @@
   "id": "gornergrat",
   "where": [
    "App screens",
-   "Film",
    "App Store pictures and films"
   ],
   "file": "GGB Bhe 4-4 Gornergrat - Rotenboden.jpg",
@@ -112,6 +113,7 @@
  {
   "id": "grindelwald-first",
   "where": [
+   "Film",
    "App Store pictures and films"
   ],
   "file": "Bachalpsee_reflection.jpg",
@@ -136,6 +138,7 @@
  {
   "id": "gruyeres",
   "where": [
+   "Film",
    "App Store pictures and films"
   ],
   "file": "Gruyères_et_sa_cité_médiévale.jpg",
@@ -148,6 +151,7 @@
   "id": "hg-samtisersee",
   "where": [
    "App screens",
+   "Film",
    "App Store pictures and films"
   ],
   "file": "Der_Sämtisersee_im_Herbstkleid.jpg",
@@ -160,6 +164,7 @@
   "id": "hg-talalpsee",
   "where": [
    "Collections",
+   "Film",
    "App Store pictures and films"
   ],
   "file": "Talalpsee.JPG",
@@ -171,8 +176,8 @@
  {
   "id": "lauterbrunnen",
   "where": [
-   "App screens",
    "Collections",
+   "App screens",
    "Film",
    "App Store pictures and films"
   ],
@@ -186,7 +191,6 @@
   "id": "lavaux",
   "where": [
    "App screens",
-   "Film",
    "App Store pictures and films"
   ],
   "file": "Lavaux_Switzerland.jpg",
@@ -211,6 +215,7 @@
  {
   "id": "monte-bre",
   "where": [
+   "Film",
    "App Store pictures and films"
   ],
   "file": "CH.TI.Castagnola 2021-04-17 Lago-di-Lugano 0829 16x9-R 16K.jpg",
@@ -222,6 +227,7 @@
  {
   "id": "muottas-muragl",
   "where": [
+   "Film",
    "App Store pictures and films"
   ],
   "file": "Muottas Muragl Aussicht.jpg",
@@ -233,7 +239,6 @@
  {
   "id": "murren",
   "where": [
-   "Film",
    "App Store pictures and films"
   ],
   "file": "1_Mürren_2022.jpg",
@@ -269,21 +274,9 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jungfraubahn_train_at_the_Kleine_Scheidegg_railway_station.jpg"
  },
  {
-  "id": "ride-wabar",
-  "where": [
-   "App screens"
-  ],
-  "file": "Wengernalpbahn_Lauterbrunnen_Switzerland.jpg",
-  "author": "hrs51",
-  "license": "CC BY 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wengernalpbahn_Lauterbrunnen_Switzerland.jpg"
- },
- {
   "id": "rigi",
   "where": [
    "App screens",
-   "Film",
    "App Store pictures and films"
   ],
   "file": "RB BDhe 2-4 II Rigi Staffel - Rigi Kulm.jpg",
@@ -320,6 +313,7 @@
   "id": "taste-kornhaus",
   "where": [
    "App screens",
+   "Film",
    "App Store pictures and films"
   ],
   "file": "Kornhaus_Bern_(3).jpg",
@@ -353,6 +347,7 @@
  {
   "id": "taste-zeughaus",
   "where": [
+   "Film",
    "App Store pictures and films"
   ],
   "file": "Zürich_Zeughauskeller.jpg",
@@ -364,6 +359,7 @@
  {
   "id": "thun-castle",
   "where": [
+   "Film",
    "App Store pictures and films"
   ],
   "file": "Thun_Schloss_Thun_2.JPG",
@@ -376,7 +372,6 @@
   "id": "town-bern",
   "where": [
    "App screens",
-   "Film",
    "App Store pictures and films"
   ],
   "file": "Altstadt_Bern_(Südostseite).jpg",
@@ -402,7 +397,6 @@
   "id": "town-lucerne",
   "where": [
    "App screens",
-   "Film",
    "App Store pictures and films"
   ],
   "file": "Aerial_view_of_Luzern_Altstadt_rechts_(2).jpg",
@@ -462,6 +456,7 @@
  {
   "id": "visit-bergbahn",
   "where": [
+   "Film",
    "App Store pictures and films"
   ],
   "file": "Bahnmuseum_Albula-10.jpg",
@@ -484,7 +479,6 @@
  {
   "id": "visit-gruyere",
   "where": [
-   "Film",
    "App Store pictures and films"
   ],
   "file": "Cave_d'affinage_à_Gruyères.JPG",
@@ -496,7 +490,6 @@
  {
   "id": "visit-klee",
   "where": [
-   "Film",
    "App Store pictures and films"
   ],
   "file": "Zentrum_Paul_Klee,_Bern_-_ch.jpg",
@@ -519,8 +512,8 @@
  {
   "id": "visit-landes",
   "where": [
-   "App screens",
    "Collections",
+   "App screens",
    "Film",
    "App Store pictures and films"
   ],
@@ -533,6 +526,7 @@
  {
   "id": "visit-verkehr",
   "where": [
+   "App screens",
    "Film",
    "App Store pictures and films"
   ],
@@ -545,7 +539,6 @@
  {
   "id": "visit-zermatt",
   "where": [
-   "Film",
    "App Store pictures and films"
   ],
   "file": "Matterhorn_museum.jpg",
@@ -557,7 +550,6 @@
  {
   "id": "wengen",
   "where": [
-   "Film",
    "App Store pictures and films"
   ],
   "file": "1_wengen_2012.jpg",
@@ -569,6 +561,7 @@
  {
   "id": "zermatt-five-lakes",
   "where": [
+   "Film",
    "App Store pictures and films"
   ],
   "file": "Stellisee mit Matterhorn.jpg",
@@ -576,5 +569,27 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stellisee_mit_Matterhorn.jpg"
+ },
+ {
+  "id": "ride-oberalp",
+  "where": [
+   "App screens"
+  ],
+  "file": "00 0322 Matterhorn-Gotthard-Bahn - Bahnhof Oberalppass.jpg",
+  "author": "W. Bulach",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_0322_Matterhorn-Gotthard-Bahn_-_Bahnhof_Oberalppass.jpg"
+ },
+ {
+  "id": "taste-auere",
+  "where": [
+   "App screens"
+  ],
+  "file": "Marmite-Escalade-window.jpg",
+  "author": "Schutz (attributed on Wikimedia Commons)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marmite-Escalade-window.jpg"
  }
 ]
